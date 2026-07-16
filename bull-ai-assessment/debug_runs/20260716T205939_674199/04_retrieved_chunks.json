@@ -1,0 +1,213 @@
+{
+  "company_profile": {
+    "query": "company name sector report date company overview",
+    "chunks": [
+      {
+        "chunk_id": "chunk-006",
+        "score": 0.08501879870891571,
+        "page_start": 14,
+        "page_end": 17,
+        "section_title": "PAGE 11",
+        "sections": [
+          "investment_highlights"
+        ]
+      },
+      {
+        "chunk_id": "chunk-001",
+        "score": 0.042175423353910446,
+        "page_start": 1,
+        "page_end": 5,
+        "section_title": "October 17, 2025",
+        "sections": [
+          "investment_highlights"
+        ]
+      }
+    ]
+  },
+  "financial_statements": {
+    "query": "quarter highlights revenue EBITDA PAT cash PAT profit loss balance sheet cash flow financial performance",
+    "chunks": [
+      {
+        "chunk_id": "chunk-004",
+        "score": 0.13869355618953705,
+        "page_start": 10,
+        "page_end": 12,
+        "section_title": "PAGE 7",
+        "sections": [
+          "balance_sheet",
+          "cash_flow"
+        ]
+      },
+      {
+        "chunk_id": "chunk-002",
+        "score": 0.08177218586206436,
+        "page_start": 4,
+        "page_end": 8,
+        "section_title": "L&T TECHNOLOGY SERVICES LIMITED",
+        "sections": [
+          "investment_highlights"
+        ]
+      }
+    ]
+  },
+  "key_ratios": {
+    "query": "financial ratios margins leverage debt coverage asset quality NPA",
+    "chunks": [
+      {
+        "chunk_id": "chunk-001",
+        "score": 0.06040274724364281,
+        "page_start": 1,
+        "page_end": 5,
+        "section_title": "October 17, 2025",
+        "sections": [
+          "investment_highlights"
+        ]
+      },
+      {
+        "chunk_id": "chunk-003",
+        "score": 0.05088401585817337,
+        "page_start": 8,
+        "page_end": 10,
+        "section_title": "PAGE 5",
+        "sections": [
+          "investment_highlights",
+          "profit_loss"
+        ]
+      }
+    ]
+  },
+  "risk_analysis": {
+    "query": "risk factors risks challenges",
+    "chunks": [
+      {
+        "chunk_id": "chunk-003",
+        "score": 0.0210953988134861,
+        "page_start": 8,
+        "page_end": 10,
+        "section_title": "PAGE 5",
+        "sections": [
+          "investment_highlights",
+          "profit_loss"
+        ]
+      },
+      {
+        "chunk_id": "chunk-006",
+        "score": 0.017390210181474686,
+        "page_start": 14,
+        "page_end": 17,
+        "section_title": "PAGE 11",
+        "sections": [
+          "investment_highlights"
+        ]
+      }
+    ]
+  },
+  "management_commentary": {
+    "query": "strategic updates capacity expansion projects management commentary guidance future plans",
+    "chunks": [
+      {
+        "chunk_id": "chunk-003",
+        "score": 0.04892030358314514,
+        "page_start": 8,
+        "page_end": 10,
+        "section_title": "PAGE 5",
+        "sections": [
+          "investment_highlights",
+          "profit_loss"
+        ]
+      },
+      {
+        "chunk_id": "chunk-004",
+        "score": 0.03186264634132385,
+        "page_start": 10,
+        "page_end": 12,
+        "section_title": "PAGE 7",
+        "sections": [
+          "balance_sheet",
+          "cash_flow"
+        ]
+      }
+    ]
+  },
+  "investment_highlights": {
+    "query": "company highlights quarterly highlights key highlights strategic updates catalysts growth drivers",
+    "chunks": [
+      {
+        "chunk_id": "chunk-002",
+        "score": 0.0972546860575676,
+        "page_start": 4,
+        "page_end": 8,
+        "section_title": "L&T TECHNOLOGY SERVICES LIMITED",
+        "sections": [
+          "investment_highlights"
+        ]
+      },
+      {
+        "chunk_id": "chunk-001",
+        "score": 0.09717591106891632,
+        "page_start": 1,
+        "page_end": 5,
+        "section_title": "October 17, 2025",
+        "sections": [
+          "investment_highlights"
+        ]
+      }
+    ]
+  },
+  "valuation": {
+    "query": "valuation multiples fair value target price",
+    "chunks": [
+      {
+        "chunk_id": "chunk-002",
+        "score": 0.018189335241913795,
+        "page_start": 4,
+        "page_end": 8,
+        "section_title": "L&T TECHNOLOGY SERVICES LIMITED",
+        "sections": [
+          "investment_highlights"
+        ]
+      },
+      {
+        "chunk_id": "chunk-003",
+        "score": 0.017224321141839027,
+        "page_start": 8,
+        "page_end": 10,
+        "section_title": "PAGE 5",
+        "sections": [
+          "investment_highlights",
+          "profit_loss"
+        ]
+      }
+    ]
+  },
+  "recommendation": {
+    "query": "recommendation rating current market price CMP target price",
+    "chunks": [
+      {
+        "chunk_id": "chunk-004",
+        "score": 0.039828311651945114,
+        "page_start": 10,
+        "page_end": 12,
+        "section_title": "PAGE 7",
+        "sections": [
+          "balance_sheet",
+          "cash_flow"
+        ]
+      },
+      {
+        "chunk_id": "chunk-006",
+        "score": 0.03299560397863388,
+        "page_start": 14,
+        "page_end": 17,
+        "section_title": "PAGE 11",
+        "sections": [
+          "investment_highlights"
+        ]
+      }
+    ]
+  },
+  "business_summary": {
+    "query": "synthesize from extracted facts",
+    "chunks": []
+  }
+}

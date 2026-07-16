@@ -1,0 +1,33 @@
+{
+  "company_name": "LTTS",
+  "sector": null,
+  "report_date": null,
+  "recommendation": null,
+  "cmp": null,
+  "target_price": null,
+  "return_potential": null,
+  "summary": {
+    "narrative": null,
+    "points": []
+  },
+  "investment_thesis": {
+    "narrative": null,
+    "points": []
+  },
+  "key_highlights": [],
+  "outlook": {
+    "narrative": null,
+    "points": []
+  },
+  "risk_factors": [],
+  "management_commentary": null,
+  "revenue_trend": [],
+  "ebitda_trend": [],
+  "pat_trend": [],
+  "quarterly_financials": [],
+  "valuation_metrics": [],
+  "profit_loss": [],
+  "balance_sheet": [],
+  "cash_flow": [],
+  "ratios": []
+}

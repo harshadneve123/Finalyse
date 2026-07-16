@@ -1,0 +1,207 @@
+{
+  "company_profile": {
+    "query": "company name sector report date company overview",
+    "chunks": [
+      {
+        "chunk_id": "chunk-004",
+        "score": 0.05853184312582016,
+        "page_start": 12,
+        "page_end": 15,
+        "section_title": "Balance sheet growth",
+        "sections": [
+          "balance_sheet"
+        ]
+      },
+      {
+        "chunk_id": "chunk-006",
+        "score": 0.048943135887384415,
+        "page_start": 18,
+        "page_end": 23,
+        "section_title": "NPA trends",
+        "sections": [
+          "asset_quality"
+        ]
+      }
+    ]
+  },
+  "financial_statements": {
+    "query": "quarter highlights revenue EBITDA PAT cash PAT profit loss balance sheet cash flow financial performance",
+    "chunks": [
+      {
+        "chunk_id": "chunk-001",
+        "score": 0.16323962807655334,
+        "page_start": 1,
+        "page_end": 7,
+        "section_title": "PRACHITI D",
+        "sections": [
+          "cash_flow",
+          "asset_quality"
+        ]
+      },
+      {
+        "chunk_id": "chunk-011",
+        "score": 0.07406772673130035,
+        "page_start": 42,
+        "page_end": 45,
+        "section_title": "Consolidated profit & loss statement (2/2)",
+        "sections": [
+          "balance_sheet",
+          "ratios"
+        ]
+      }
+    ]
+  },
+  "key_ratios": {
+    "query": "financial ratios margins leverage debt coverage asset quality NPA",
+    "chunks": [
+      {
+        "chunk_id": "chunk-006",
+        "score": 0.06810881942510605,
+        "page_start": 18,
+        "page_end": 23,
+        "section_title": "NPA trends",
+        "sections": [
+          "asset_quality"
+        ]
+      },
+      {
+        "chunk_id": "chunk-005",
+        "score": 0.0680905357003212,
+        "page_start": 15,
+        "page_end": 18,
+        "section_title": "1.",
+        "sections": [
+          "balance_sheet",
+          "asset_quality"
+        ]
+      }
+    ]
+  },
+  "risk_analysis": {
+    "query": "risk factors risks challenges",
+    "chunks": [
+      {
+        "chunk_id": "chunk-001",
+        "score": 0.05082464963197708,
+        "page_start": 1,
+        "page_end": 7,
+        "section_title": "PRACHITI D",
+        "sections": [
+          "cash_flow",
+          "asset_quality"
+        ]
+      },
+      {
+        "chunk_id": "chunk-008",
+        "score": 0.031956057995557785,
+        "page_start": 29,
+        "page_end": 33,
+        "section_title": "Portfolio of overseas branches",
+        "sections": [
+          "balance_sheet",
+          "ratios",
+          "capital"
+        ]
+      }
+    ]
+  },
+  "management_commentary": {
+    "query": "strategic updates capacity expansion projects management commentary guidance future plans",
+    "chunks": [
+      {
+        "chunk_id": "chunk-001",
+        "score": 0.08437886089086533,
+        "page_start": 1,
+        "page_end": 7,
+        "section_title": "PRACHITI D",
+        "sections": [
+          "cash_flow",
+          "asset_quality"
+        ]
+      },
+      {
+        "chunk_id": "chunk-003",
+        "score": 0.054630398750305176,
+        "page_start": 9,
+        "page_end": 12,
+        "section_title": "Profit & loss statement",
+        "sections": [
+          "ratios"
+        ]
+      }
+    ]
+  },
+  "investment_highlights": {
+    "query": "company highlights quarterly highlights key highlights strategic updates catalysts growth drivers",
+    "chunks": [
+      {
+        "chunk_id": "chunk-001",
+        "score": 0.08320581912994385,
+        "page_start": 1,
+        "page_end": 7,
+        "section_title": "PRACHITI D",
+        "sections": [
+          "cash_flow",
+          "asset_quality"
+        ]
+      },
+      {
+        "chunk_id": "chunk-006",
+        "score": 0.05752605199813843,
+        "page_start": 18,
+        "page_end": 23,
+        "section_title": "NPA trends",
+        "sections": [
+          "asset_quality"
+        ]
+      }
+    ]
+  },
+  "valuation": {
+    "query": "valuation multiples fair value target price",
+    "chunks": [
+      {
+        "chunk_id": "chunk-010",
+        "score": 0.05133689194917679,
+        "page_start": 38,
+        "page_end": 42,
+        "section_title": "Thank you",
+        "sections": []
+      },
+      {
+        "chunk_id": "chunk-006",
+        "score": 0.0461098849773407,
+        "page_start": 18,
+        "page_end": 23,
+        "section_title": "NPA trends",
+        "sections": [
+          "asset_quality"
+        ]
+      }
+    ]
+  },
+  "recommendation": {
+    "query": "recommendation rating current market price CMP target price",
+    "chunks": [
+      {
+        "chunk_id": "chunk-001",
+        "score": 0.056252576410770416,
+        "page_start": 1,
+        "page_end": 7,
+        "section_title": "PRACHITI D",
+        "sections": [
+          "cash_flow",
+          "asset_quality"
+        ]
+      },
+      {
+        "chunk_id": "chunk-009",
+        "score": 0.04695818945765495,
+        "page_start": 33,
+        "page_end": 39,
+        "section_title": "Group companies",
+        "sections": []
+      }
+    ]
+  }
+}

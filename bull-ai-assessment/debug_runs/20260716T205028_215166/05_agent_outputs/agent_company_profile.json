@@ -1,0 +1,64 @@
+{
+  "raw_response": "```json\n{\n  \"sector\": \"Energy\",\n  \"report_date\": \"17th October, 2025\",\n  \"financial_tables\": [\n    {\n      \"label\": \"Sector-wise Installed Capacity\",\n      \"values\": {\n        \"Thermal\": 53,\n        \"Nuclear\": 9,\n        \"Hydro\": 50,\n        \"Renewables\": 389\n      }\n    },\n    {\n      \"label\": \"Renewable Capacity Breakdown\",\n      \"values\": {\n        \"Wind\": 197,\n        \"Solar\": 17,\n        \"Other RES\": 175\n      }\n    },\n    {\n      \"label\": \"Overall segment wise net capacity additions (GW)\",\n      \"values\": {\n        \"Q2 FY2025\": null,\n        \"Q2 FY2026\": null\n      }\n    },\n    {\n      \"label\": \"Renewable Capacity Additions (excl. Hydro) GW\",\n      \"values\": {\n        \"YTD 2025\": null,\n        \"YTD 2026\": null\n      }\n    },\n    {\n      \"label\": \"DAM Market Cleared Volume (MUs)\",\n      \"values\": {\n        \"FY 2026\": null,\n        \"FY 2025\": null,\n        \"FY 2024\": null\n      }\n    },\n    {\n      \"label\": \"Total Cleared Volume (MUs)\",\n      \"values\": {\n        \"FY 2026\": null,\n        \"FY 2025\": null,\n        \"FY 2024\": null\n      }\n    },\n    {\n      \"label\": \"Monthly Average Merchant Tariff (₹/unit)\",\n      \"values\": {\n        \"FY 2026\": null,\n        \"FY 2025\": null,\n        \"FY 2024\": null\n      }\n    }\n  ]\n}\n```",
+  "parsed_output": {
+    "sector": "Energy",
+    "report_date": "17th October, 2025",
+    "financial_tables": [
+      {
+        "label": "Sector-wise Installed Capacity",
+        "values": {
+          "Thermal": 53,
+          "Nuclear": 9,
+          "Hydro": 50,
+          "Renewables": 389
+        }
+      },
+      {
+        "label": "Renewable Capacity Breakdown",
+        "values": {
+          "Wind": 197,
+          "Solar": 17,
+          "Other RES": 175
+        }
+      },
+      {
+        "label": "Overall segment wise net capacity additions (GW)",
+        "values": {
+          "Q2 FY2025": null,
+          "Q2 FY2026": null
+        }
+      },
+      {
+        "label": "Renewable Capacity Additions (excl. Hydro) GW",
+        "values": {
+          "YTD 2025": null,
+          "YTD 2026": null
+        }
+      },
+      {
+        "label": "DAM Market Cleared Volume (MUs)",
+        "values": {
+          "FY 2026": null,
+          "FY 2025": null,
+          "FY 2024": null
+        }
+      },
+      {
+        "label": "Total Cleared Volume (MUs)",
+        "values": {
+          "FY 2026": null,
+          "FY 2025": null,
+          "FY 2024": null
+        }
+      },
+      {
+        "label": "Monthly Average Merchant Tariff (₹/unit)",
+        "values": {
+          "FY 2026": null,
+          "FY 2025": null,
+          "FY 2024": null
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "raw_response": "```json\n{\n  \"risk_factors\": [\n    {\n      \"label\": \"Debt\",\n      \"description\": \"Net Debt to Equity at 2.1x, Net Debt to Proforma Steady-state EBITDA at 4.8x\",\n      \"impact\": null,\n      \"mitigants\": [],\n      \"metrics\": {\n        \"Net Debt to Equity\": 2.1,\n        \"Net Debt to Proforma Steady-state EBITDA\": 4.8\n      }\n    },\n    {\n      \"label\": \"Receivables\",\n      \"description\": \"Receivables on DSO basis stood at 64 days\",\n      \"impact\": null,\n      \"mitigants\": [],\n      \"metrics\": {\n        \"DSO\": 64\n      }\n    },\n    {\n      \"label\": \"Credit Rating\",\n      \"description\": \"Credit rating affirmed at 'AA/Stable/A1+' by India Ratings and ICRA\",\n      \"impact\": null,\n      \"mitigants\": [],\n      \"metrics\": {}\n    },\n    {\n      \"label\": \"Water Resource Security\",\n      \"description\": \"Strategic acquisition of KSK Water Infrastructure to lock in Mahanadi plant’s water resource security\",\n      \"impact\": null,\n      \"mitigants\": [],\n      \"metrics\": {}\n    },\n    {\n      \"label\": \"Equipment Supply\",\n      \"description\": \"Scheme of arrangement with GE Power India to acquire its boiler manufacturing business\",\n      \"impact\": null,\n      \"mitigants\": [],\n      \"metrics\": {}\n    }\n  ]\n}\n```",
+  "parsed_output": {
+    "risk_factors": [
+      {
+        "label": "Debt",
+        "description": "Net Debt to Equity at 2.1x, Net Debt to Proforma Steady-state EBITDA at 4.8x",
+        "impact": null,
+        "mitigants": [],
+        "metrics": {
+          "Net Debt to Equity": 2.1,
+          "Net Debt to Proforma Steady-state EBITDA": 4.8
+        }
+      },
+      {
+        "label": "Receivables",
+        "description": "Receivables on DSO basis stood at 64 days",
+        "impact": null,
+        "mitigants": [],
+        "metrics": {
+          "DSO": 64
+        }
+      },
+      {
+        "label": "Credit Rating",
+        "description": "Credit rating affirmed at 'AA/Stable/A1+' by India Ratings and ICRA",
+        "impact": null,
+        "mitigants": [],
+        "metrics": {}
+      },
+      {
+        "label": "Water Resource Security",
+        "description": "Strategic acquisition of KSK Water Infrastructure to lock in Mahanadi plant’s water resource security",
+        "impact": null,
+        "mitigants": [],
+        "metrics": {}
+      },
+      {
+        "label": "Equipment Supply",
+        "description": "Scheme of arrangement with GE Power India to acquire its boiler manufacturing business",
+        "impact": null,
+        "mitigants": [],
+        "metrics": {}
+      }
+    ]
+  }
+}

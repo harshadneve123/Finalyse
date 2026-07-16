@@ -1,0 +1,190 @@
+{
+  "company_profile": {
+    "query": "company name sector report date company overview",
+    "chunks": [
+      {
+        "chunk_id": "chunk-001",
+        "score": 0.15258832275867462,
+        "page_start": 1,
+        "page_end": 5,
+        "section_title": "MONICA",
+        "sections": []
+      },
+      {
+        "chunk_id": "chunk-035",
+        "score": 0.07768715173006058,
+        "page_start": 48,
+        "page_end": 49,
+        "section_title": "127",
+        "sections": []
+      }
+    ]
+  },
+  "financial_statements": {
+    "query": "quarter highlights revenue EBITDA PAT cash PAT profit loss balance sheet cash flow financial performance",
+    "chunks": [
+      {
+        "chunk_id": "chunk-004",
+        "score": 0.19937333464622498,
+        "page_start": 7,
+        "page_end": 8,
+        "section_title": "Consolidated",
+        "sections": [
+          "investment_highlights",
+          "balance_sheet",
+          "valuation"
+        ]
+      },
+      {
+        "chunk_id": "chunk-007",
+        "score": 0.16632917523384094,
+        "page_start": 10,
+        "page_end": 12,
+        "section_title": "Consolidated Financial Results",
+        "sections": []
+      }
+    ]
+  },
+  "key_ratios": {
+    "query": "financial ratios margins leverage debt coverage asset quality NPA",
+    "chunks": [
+      {
+        "chunk_id": "chunk-015",
+        "score": 0.19748026132583618,
+        "page_start": 20,
+        "page_end": 21,
+        "section_title": "Continued Focus on Health & Safety Excellence",
+        "sections": [
+          "valuation"
+        ]
+      },
+      {
+        "chunk_id": "chunk-007",
+        "score": 0.14242082834243774,
+        "page_start": 10,
+        "page_end": 12,
+        "section_title": "Consolidated Financial Results",
+        "sections": []
+      }
+    ]
+  },
+  "risk_analysis": {
+    "query": "risk factors risks challenges",
+    "chunks": [
+      {
+        "chunk_id": "chunk-004",
+        "score": 0.04828045517206192,
+        "page_start": 7,
+        "page_end": 8,
+        "section_title": "Consolidated",
+        "sections": [
+          "investment_highlights",
+          "balance_sheet",
+          "valuation"
+        ]
+      },
+      {
+        "chunk_id": "chunk-007",
+        "score": 0.04394013062119484,
+        "page_start": 10,
+        "page_end": 12,
+        "section_title": "Consolidated Financial Results",
+        "sections": []
+      }
+    ]
+  },
+  "management_commentary": {
+    "query": "strategic updates capacity expansion projects management commentary guidance future plans",
+    "chunks": [
+      {
+        "chunk_id": "chunk-030",
+        "score": 0.13913311064243317,
+        "page_start": 39,
+        "page_end": 44,
+        "section_title": "Under Construction Projects",
+        "sections": []
+      },
+      {
+        "chunk_id": "chunk-001",
+        "score": 0.1341659277677536,
+        "page_start": 1,
+        "page_end": 5,
+        "section_title": "MONICA",
+        "sections": []
+      }
+    ]
+  },
+  "investment_highlights": {
+    "query": "company highlights quarterly highlights key highlights strategic updates catalysts growth drivers",
+    "chunks": [
+      {
+        "chunk_id": "chunk-004",
+        "score": 0.10929082334041595,
+        "page_start": 7,
+        "page_end": 8,
+        "section_title": "Consolidated",
+        "sections": [
+          "investment_highlights",
+          "balance_sheet",
+          "valuation"
+        ]
+      },
+      {
+        "chunk_id": "chunk-001",
+        "score": 0.0893610268831253,
+        "page_start": 1,
+        "page_end": 5,
+        "section_title": "MONICA",
+        "sections": []
+      }
+    ]
+  },
+  "valuation": {
+    "query": "valuation multiples fair value target price",
+    "chunks": [
+      {
+        "chunk_id": "chunk-009",
+        "score": 0.17284536361694336,
+        "page_start": 13,
+        "page_end": 14,
+        "section_title": "Superior Financial Risk Profile",
+        "sections": [
+          "balance_sheet",
+          "ratios"
+        ]
+      },
+      {
+        "chunk_id": "chunk-008",
+        "score": 0.16400042176246643,
+        "page_start": 12,
+        "page_end": 13,
+        "section_title": "Net Debt Movement",
+        "sections": [
+          "balance_sheet",
+          "ratios"
+        ]
+      }
+    ]
+  },
+  "recommendation": {
+    "query": "recommendation rating current market price CMP target price",
+    "chunks": [
+      {
+        "chunk_id": "chunk-019",
+        "score": 0.11081328243017197,
+        "page_start": 26,
+        "page_end": 29,
+        "section_title": "Investor Relations Contact:",
+        "sections": []
+      },
+      {
+        "chunk_id": "chunk-020",
+        "score": 0.08713671565055847,
+        "page_start": 29,
+        "page_end": 30,
+        "section_title": "Operational Assets 5,658* MW",
+        "sections": []
+      }
+    ]
+  }
+}

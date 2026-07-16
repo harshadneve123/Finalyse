@@ -1,0 +1,17 @@
+{
+  "raw_response": "```\n{\n  \"summary\": {\n    \"narrative\": null,\n    \"points\": []\n  },\n  \"investment_thesis\": {\n    \"narrative\": null,\n    \"points\": []\n  },\n  \"outlook\": {\n    \"narrative\": null,\n    \"points\": []\n  }\n}\n```",
+  "parsed_output": {
+    "summary": {
+      "narrative": null,
+      "points": []
+    },
+    "investment_thesis": {
+      "narrative": null,
+      "points": []
+    },
+    "outlook": {
+      "narrative": null,
+      "points": []
+    }
+  }
+}

@@ -1,0 +1,107 @@
+{
+  "raw_response": "Here is the extracted JSON object:\n\n```json\n{\n  \"profit_loss\": [\n    {\n      \"label\": \"Total Revenue\",\n      \"values\": {\n        \"Q2 FY26\": 5361,\n        \"Q2 FY25\": 3459,\n        \"H1 FY26\": 10772,\n        \"H1 FY25\": 6502\n      }\n    },\n    {\n      \"label\": \"EBITDA\",\n      \"values\": {\n        \"Q2 FY26\": 3180,\n        \"Q2 FY25\": 1907,\n        \"H1 FY26\": 6237,\n        \"H1 FY25\": 3488\n      }\n    },\n    {\n      \"label\": \"EBITDA Margin(%)\",\n      \"values\": {\n        \"Q2 FY26\": 59,\n        \"Q2 FY25\": 55,\n        \"H1 FY26\": 58,\n        \"H1 FY25\": 54\n      }\n    },\n    {\n      \"label\": \"Depreciation\",\n      \"values\": {\n        \"Q2 FY26\": 809,\n        \"Q2 FY25\": 392,\n        \"H1 FY26\": 1548,\n        \"H1 FY25\": 767\n      }\n    },\n    {\n      \"label\": \"Finance Cost\",\n      \"values\": {\n        \"Q2 FY26\": 1418,\n        \"Q2 FY25\": 518,\n        \"H1 FY26\": 2723,\n        \"H1 FY25\": 1029\n      }\n    },\n    {\n      \"label\": \"Profit Before Tax\",\n      \"values\": {\n        \"Q2 FY26\": 954,\n        \"Q2 FY25\": 997,\n        \"H1 FY26\": 1966,\n        \"H1 FY25\": 1691\n      }\n    },\n    {\n      \"label\": \"Profit After Tax\",\n      \"values\": {\n        \"Q2 FY26\": 705,\n        \"Q2 FY25\": 853,\n        \"H1 FY26\": 1448,\n        \"H1 FY25\": 1375\n      }\n    },\n    {\n      \"label\": \"Cash Profit After Tax\",\n      \"values\": {\n        \"Q2 FY26\": 1512,\n        \"Q2 FY25\": 1190,\n        \"H1 FY26\": 3090,\n        \"H1 FY25\": 2148\n      }\n    }\n  ],\n  \"balance_sheet\": [\n    {\n      \"label\": \"Net Debt\",\n      \"values\": {\n        \"Jun 30,2025\": 46449,\n        \"Sep 30,2025\": 12467\n      }\n    },\n    {\n      \"label\": \"Proforma EBITDA (TTM; ₹ Cr)\",\n      \"values\": {\n        \"Combined (Excl. Under Construction)\": 10267\n      }\n    },\n    {\n      \"label\": \"ND/EBITDA (x)\",\n      \"values\": {\n        \"Combined (Excl. Under Construction)\": 4.8\n      }\n    },\n    {\n      \"label\": \"Cash & Cash Equivalents\",\n      \"values\": {\n        \"Q2 FY26\": 6181\n      }\n    }\n  ],\n  \"cash_flow\": [],\n  \"quarterly_financials\": [\n    {\n      \"label\": \"Total Revenue\",\n      \"values\": {\n        \"Q2 FY26\": 5361,\n        \"Q2 FY25\": 3459,\n        \"H1 FY26\": 10772,\n        \"H1 FY25\": 6502\n      }\n    },\n    {\n      \"label\": \"EBITDA\",\n      \"values\": {\n        \"Q2 FY26\": 3180,\n        \"Q2 FY25\": 1907,\n        \"H1 FY26\": 6237,\n        \"H1 FY25\": 3488\n      }\n    },\n    {\n      \"label\": \"EBITDA Margin(%)\",\n      \"values\": {\n        \"Q2 FY26\": 59,\n        \"Q2 FY25\": 55,\n        \"H1 FY26\": 58,\n        \"H1 FY25\": 54\n      }\n    },\n    {\n      \"label\":",
+  "parsed_output": {
+    "profit_loss": [
+      {
+        "label": "Total Revenue",
+        "values": {
+          "Q2 FY26": 5361,
+          "Q2 FY25": 3459,
+          "H1 FY26": 10772,
+          "H1 FY25": 6502
+        }
+      },
+      {
+        "label": "EBITDA",
+        "values": {
+          "Q2 FY26": 3180,
+          "Q2 FY25": 1907,
+          "H1 FY26": 6237,
+          "H1 FY25": 3488
+        }
+      },
+      {
+        "label": "EBITDA Margin(%)",
+        "values": {
+          "Q2 FY26": 59,
+          "Q2 FY25": 55,
+          "H1 FY26": 58,
+          "H1 FY25": 54
+        }
+      },
+      {
+        "label": "Depreciation",
+        "values": {
+          "Q2 FY26": 809,
+          "Q2 FY25": 392,
+          "H1 FY26": 1548,
+          "H1 FY25": 767
+        }
+      },
+      {
+        "label": "Finance Cost",
+        "values": {
+          "Q2 FY26": 1418,
+          "Q2 FY25": 518,
+          "H1 FY26": 2723,
+          "H1 FY25": 1029
+        }
+      },
+      {
+        "label": "Profit Before Tax",
+        "values": {
+          "Q2 FY26": 954,
+          "Q2 FY25": 997,
+          "H1 FY26": 1966,
+          "H1 FY25": 1691
+        }
+      },
+      {
+        "label": "Profit After Tax",
+        "values": {
+          "Q2 FY26": 705,
+          "Q2 FY25": 853,
+          "H1 FY26": 1448,
+          "H1 FY25": 1375
+        }
+      },
+      {
+        "label": "Cash Profit After Tax",
+        "values": {
+          "Q2 FY26": 1512,
+          "Q2 FY25": 1190,
+          "H1 FY26": 3090,
+          "H1 FY25": 2148
+        }
+      }
+    ],
+    "balance_sheet": [
+      {
+        "label": "Net Debt",
+        "values": {
+          "Jun 30,2025": 46449,
+          "Sep 30,2025": 12467
+        }
+      },
+      {
+        "label": "Proforma EBITDA (TTM; ₹ Cr)",
+        "values": {
+          "Combined (Excl. Under Construction)": 10267
+        }
+      },
+      {
+        "label": "ND/EBITDA (x)",
+        "values": {
+          "Combined (Excl. Under Construction)": 4.8
+        }
+      },
+      {
+        "label": "Cash & Cash Equivalents",
+        "values": {
+          "Q2 FY26": 6181
+        }
+      }
+    ],
+    "cash_flow": []
+  }
+}

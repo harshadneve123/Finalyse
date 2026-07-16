@@ -1,0 +1,36 @@
+{
+  "raw_response": "```json\n{\n  \"sector\": \"Energy\",\n  \"report_date\": \"30th September, 2025\",\n  \"financial_tables\": [\n    {\n      \"label\": \"Sector-wise Installed Capacity\",\n      \"values\": {\n        \"Thermal\": 53,\n        \"Nuclear\": 9,\n        \"Hydro\": 50,\n        \"Renewables\": 197,\n        \"Total\": 501\n      }\n    },\n    {\n      \"label\": \"Renewable Capacity Breakdown\",\n      \"values\": {\n        \"Wind\": 17,\n        \"Solar\": 23,\n        \"Other RES\": 22,\n        \"Total RES\": 245\n      }\n    },\n    {\n      \"label\": \"Merchant Power – Day Ahead Market\",\n      \"values\": {\n        \"DAM Market Cleared Volume (MUs)\": 14.5,\n        \"Total Cleared Volume (MUs)\": 35.2,\n        \"Monthly Average Merchant Tariff (₹/unit)\": 3.92\n      }\n    }\n  ]\n}\n```",
+  "parsed_output": {
+    "sector": "Energy",
+    "report_date": "30th September, 2025",
+    "financial_tables": [
+      {
+        "label": "Sector-wise Installed Capacity",
+        "values": {
+          "Thermal": 53,
+          "Nuclear": 9,
+          "Hydro": 50,
+          "Renewables": 197,
+          "Total": 501
+        }
+      },
+      {
+        "label": "Renewable Capacity Breakdown",
+        "values": {
+          "Wind": 17,
+          "Solar": 23,
+          "Other RES": 22,
+          "Total RES": 245
+        }
+      },
+      {
+        "label": "Merchant Power – Day Ahead Market",
+        "values": {
+          "DAM Market Cleared Volume (MUs)": 14.5,
+          "Total Cleared Volume (MUs)": 35.2,
+          "Monthly Average Merchant Tariff (₹/unit)": 3.92
+        }
+      }
+    ]
+  }
+}

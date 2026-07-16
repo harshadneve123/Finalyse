@@ -1,0 +1,5 @@
+{
+  "embedding_dimensions": 768,
+  "chunk_count": 16,
+  "cache_key": "in_memory_hashed_embeddings"
+}

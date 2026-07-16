@@ -1,0 +1,11 @@
+{
+  "raw_response": "```json\n{\n  \"management_commentary\": {\n    \"narrative\": null,\n    \"guidance\": [],\n    \"initiatives\": [],\n    \"metrics\": {}\n  }\n}\n```",
+  "parsed_output": {
+    "management_commentary": {
+      "narrative": null,
+      "guidance": [],
+      "initiatives": [],
+      "metrics": {}
+    }
+  }
+}

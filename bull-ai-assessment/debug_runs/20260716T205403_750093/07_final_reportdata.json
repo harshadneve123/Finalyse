@@ -1,0 +1,378 @@
+{
+  "company_name": "iuhyuy",
+  "sector": "Energy",
+  "report_date": "30th September, 2025",
+  "recommendation": null,
+  "cmp": null,
+  "target_price": null,
+  "return_potential": null,
+  "summary": null,
+  "investment_thesis": null,
+  "key_highlights": [
+    {
+      "title": "Reported EBITDA",
+      "detail": "increased 67% YoY to ₹ 3,180 Cr, primarily driven by organic renewable capacity additions and contribution from Mahanadi and O2 Power; H1 FY26 EBITDA grew by 79% YoY to ₹ 6,237 Cr"
+    },
+    {
+      "title": "Q2 FY26 Reported PAT",
+      "detail": "declined by 17% YoY to ₹ 705 Cr, while it grew by 5% YoY in H1 FY26 to ₹ 1,448 Cr"
+    },
+    {
+      "title": "Cash PAT",
+      "detail": "increased by 27% YoY to ₹ 1,512 Cr and H1 FY26 Cash PAT grew by 44% YoY to 3,090 Cr"
+    },
+    {
+      "title": "Healthy Balance Sheet",
+      "detail": "Net Debt to Equity at 2.1x, Net Debt to Proforma Steady-state EBITDA at 4.8x"
+    },
+    {
+      "title": "Receivables and Cash",
+      "detail": "Receivables on DSO basis stood at 64 days; Cash & Cash Equivalents stood at ₹ 6,181 Cr"
+    },
+    {
+      "title": "Credit Rating",
+      "detail": "affirmed at 'AA/Stable/A1+' by India Ratings and ICRA"
+    },
+    {
+      "title": "Installed Capacity",
+      "detail": "at 13.2 GW; added 443 MW organic renewable capacity during the quarter"
+    },
+    {
+      "title": "Strategic Acquisitions",
+      "detail": "Completed the strategic acquisition of KSK Water Infrastructure, locking in the Mahanadi plant’s water resource security"
+    },
+    {
+      "title": "Scheme of Arrangement",
+      "detail": "Entered in a Scheme of arrangement with GE Power India to acquire its boiler manufacturing business, securing a critical part of equipment supply for growth in thermal segment"
+    },
+    {
+      "title": "Definitive Agreement",
+      "detail": "Signed definitive agreement with Statkraft to acquire 150 MW under-construction Tidong HEP, for Enterprise Valuation of ~₹1,728 crores, subject to closing adjustments"
+    }
+  ],
+  "outlook": null,
+  "risk_factors": [
+    {
+      "label": "Debt Leverage",
+      "description": "Net Debt to Equity at 2.1x, Net Debt to Proforma Steady-state EBITDA at 4.8x",
+      "impact": null,
+      "mitigants": [],
+      "metrics": {
+        "Net Debt to Equity": 2.1,
+        "Net Debt to Proforma Steady-state EBITDA": 4.8
+      }
+    },
+    {
+      "label": "Receivables",
+      "description": "Receivables on DSO basis stood at 64 days",
+      "impact": null,
+      "mitigants": [],
+      "metrics": {
+        "DSO": 64
+      }
+    },
+    {
+      "label": "Credit Rating",
+      "description": "Credit rating affirmed at 'AA/Stable/A1+' by India Ratings and ICRA",
+      "impact": null,
+      "mitigants": [],
+      "metrics": {}
+    },
+    {
+      "label": "Dependence on Renewable Energy",
+      "description": "Added 443 MW organic renewable capacity during the quarter",
+      "impact": null,
+      "mitigants": [],
+      "metrics": {
+        "Organic Renewable Capacity Addition": 443
+      }
+    },
+    {
+      "label": "Acquisition Risks",
+      "description": "Completed the strategic acquisition of KSK Water Infrastructure, locking in the Mahanadi plant’s water resource security",
+      "impact": null,
+      "mitigants": [],
+      "metrics": {}
+    },
+    {
+      "label": "Supply Chain Risks",
+      "description": "Entered in a Scheme of arrangement with GE Power India to acquire its boiler manufacturing business, securing a critical part of equipment supply for growth in thermal segment",
+      "impact": null,
+      "mitigants": [],
+      "metrics": {}
+    }
+  ],
+  "management_commentary": {
+    "narrative": null,
+    "guidance": [],
+    "initiatives": [],
+    "metrics": {}
+  },
+  "revenue_trend": [],
+  "ebitda_trend": [],
+  "pat_trend": [],
+  "quarterly_financials": [],
+  "valuation_metrics": [
+    {
+      "label": "Net Debt (₹ Cr)",
+      "values": {
+        "Mar-24": 26636,
+        "Jun-24": 23339,
+        "Sep-24": 24875,
+        "Dec-24": 26448,
+        "Mar-25": 43962,
+        "Jun-25": 59313,
+        "Sep-25": 61960
+      }
+    },
+    {
+      "label": "Net Worth (₹ Cr)*",
+      "values": {
+        "Mar-24": 20972,
+        "Jun-24": 21553,
+        "Sep-24": 21504,
+        "Dec-24": 20746,
+        "Mar-25": 21378,
+        "Jun-25": 22031,
+        "Sep-25": 26929
+      }
+    },
+    {
+      "label": "Cash Returns (%)",
+      "values": {
+        "Mar-24": 16,
+        "Jun-24": 16,
+        "Sep-24": 16,
+        "Dec-24": 16,
+        "Mar-25": 19,
+        "Jun-25": 20,
+        "Sep-25": null
+      }
+    },
+    {
+      "label": "Adjusted Net Worth (₹ Cr) **",
+      "values": {
+        "Jun-24": 3.8,
+        "Sep-24": 4.1,
+        "Dec-24": 4.5,
+        "Mar-25": 5.0,
+        "Jun-25": 6.0,
+        "Sep-25": 6.0
+      }
+    },
+    {
+      "label": "Cash Return on Adj. Net Worth (%)",
+      "values": {
+        "Jun-24": 2.2,
+        "Sep-24": 2.2,
+        "Dec-24": 2.8,
+        "Mar-25": 3.9,
+        "Jun-25": 4.7,
+        "Sep-25": 4.8
+      }
+    },
+    {
+      "label": "ND/TTM Proforma EBITDA",
+      "values": {
+        "Jun-24": 0.9,
+        "Sep-24": 0.9,
+        "Dec-24": 1.0,
+        "Mar-25": 1.6,
+        "Jun-25": 2.1,
+        "Sep-25": 2.1
+      }
+    },
+    {
+      "label": "ND/EBITDA",
+      "values": {
+        "Jun-24": 8.75,
+        "Sep-24": 8.81,
+        "Dec-24": 8.87,
+        "Mar-25": 9.05,
+        "Jun-25": 8.87,
+        "Sep-25": 8.79
+      }
+    },
+    {
+      "label": "ND/Equity",
+      "values": {
+        "Jun-24": null,
+        "Sep-24": null,
+        "Dec-24": null,
+        "Mar-25": null,
+        "Jun-25": null,
+        "Sep-25": null
+      }
+    }
+  ],
+  "profit_loss": [
+    {
+      "label": "Total Revenue",
+      "values": {
+        "Q2 FY26": 5361,
+        "Q2 FY25": 3459,
+        "H1 FY26": 10772,
+        "H1 FY25": 6502
+      }
+    },
+    {
+      "label": "EBITDA",
+      "values": {
+        "Q2 FY26": 3180,
+        "Q2 FY25": 1907,
+        "H1 FY26": 6237,
+        "H1 FY25": 3488
+      }
+    },
+    {
+      "label": "EBITDA Margin(%)",
+      "values": {
+        "Q2 FY26": 59,
+        "Q2 FY25": 55,
+        "H1 FY26": 58,
+        "H1 FY25": 54
+      }
+    },
+    {
+      "label": "Depreciation",
+      "values": {
+        "Q2 FY26": 809,
+        "Q2 FY25": 392,
+        "H1 FY26": 1548,
+        "H1 FY25": 767
+      }
+    },
+    {
+      "label": "Finance Cost",
+      "values": {
+        "Q2 FY26": 1418,
+        "Q2 FY25": 518,
+        "H1 FY26": 2723,
+        "H1 FY25": 1029
+      }
+    },
+    {
+      "label": "Profit Before Tax",
+      "values": {
+        "Q2 FY26": 954,
+        "Q2 FY25": 997,
+        "H1 FY26": 1966,
+        "H1 FY25": 1691
+      }
+    },
+    {
+      "label": "Profit After Tax",
+      "values": {
+        "Q2 FY26": 705,
+        "Q2 FY25": 853,
+        "H1 FY26": 1448,
+        "H1 FY25": 1375
+      }
+    },
+    {
+      "label": "Cash Profit After Tax",
+      "values": {
+        "Q2 FY26": 1512,
+        "Q2 FY25": 1190,
+        "H1 FY26": 3090,
+        "H1 FY25": 2148
+      }
+    }
+  ],
+  "balance_sheet": [
+    {
+      "label": "Net Debt",
+      "values": {
+        "Jun 30,2025": 46449,
+        "Sep 30,2025": 12467
+      }
+    },
+    {
+      "label": "Proforma EBITDA (TTM; ₹ Cr)",
+      "values": {
+        "Combined (Excl. Under Construction)": 10267
+      }
+    },
+    {
+      "label": "ND/EBITDA (x)",
+      "values": {
+        "Combined (Excl. Under Construction)": 4.8
+      }
+    },
+    {
+      "label": "Cash & Cash Equivalents",
+      "values": {
+        "Q2 FY26": 6181
+      }
+    }
+  ],
+  "cash_flow": [],
+  "ratios": [
+    {
+      "label": "EBITDA Margin(%)",
+      "values": {
+        "H1 FY26": 58,
+        "H1 FY25": 54,
+        "Q2 FY26": 59,
+        "Q2 FY25": 55
+      }
+    },
+    {
+      "label": "ND/EBITDA (x)",
+      "values": {
+        "Combined (Excl. Under Construction)": 4.8
+      }
+    },
+    {
+      "label": "Net Debt / EBITDA (excl. CWIP Debt) at",
+      "values": {
+        "Jun 30,2025": null,
+        "Sep 30,2025": 4.8
+      }
+    }
+  ],
+  "financial_tables": [
+    {
+      "label": "Sector-wise Installed Capacity",
+      "values": {
+        "Thermal": 53,
+        "Nuclear": 9,
+        "Hydro": 50,
+        "Renewables": 197,
+        "Total": 501
+      }
+    },
+    {
+      "label": "Renewable Capacity Breakdown",
+      "values": {
+        "Wind": 17,
+        "Solar": 23,
+        "Other RES": 22,
+        "Total RES": 245
+      }
+    },
+    {
+      "label": "Merchant Power – Day Ahead Market",
+      "values": {
+        "DAM Market Cleared Volume (MUs)": 14.5,
+        "Total Cleared Volume (MUs)": 35.2,
+        "Monthly Average Merchant Tariff (₹/unit)": 3.92
+      }
+    },
+    {
+      "label": "Thermal Assets | Q2 FY26 (1/2)",
+      "values": {
+        "Q2 FY26": null
+      }
+    },
+    {
+      "label": "Thermal Assets | Q2 FY26 (2/2)",
+      "values": {
+        "Q2 FY25": null,
+        "Q2 FY26": null,
+        "H1 FY25": null,
+        "H1 FY26": null
+      }
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "raw_response": "```json\n{\n  \"summary\": {\n    \"narrative\": \"JSW Energy Limited has reported a 67% YoY increase in EBITDA to ₹ 3,180 Cr, driven by organic renewable capacity additions and contributions from Mahanadi and O2 Power. The company has a healthy balance sheet with a Net Debt to Equity ratio of 2.1x and Net Debt to Proforma Steady-state EBITDA of 4.8x.\",\n    \"points\": [\n      \"67% YoY increase in EBITDA to ₹ 3,180 Cr\",\n      \"Healthy balance sheet with Net Debt to Equity ratio of 2.1x\",\n      \"Net Debt to Proforma Steady-state EBITDA of 4.8x\"\n    ]\n  },\n  \"investment_thesis\": {\n    \"narrative\": \"The company's strategic acquisitions, such as the acquisition of KSK Water Infrastructure, and its focus on renewable energy capacity additions are expected to drive growth. The company's strong credit rating and healthy balance sheet also support its investment thesis.\",\n    \"points\": [\n      \"Strategic acquisitions to drive growth\",\n      \"Focus on renewable energy capacity additions\",\n      \"Strong credit rating and healthy balance sheet\"\n    ]\n  },\n  \"outlook\": {\n    \"narrative\": \"The company's outlook is positive, driven by its growing renewable energy portfolio and strategic acquisitions. However, the company faces risks such as debt and receivables, which need to be managed effectively.\",\n    \"points\": [\n      \"Growing renewable energy portfolio\",\n      \"Strategic acquisitions to drive growth\",\n      \"Risks such as debt and receivables need to be managed effectively\"\n    ]\n  }\n}\n```",
+  "parsed_output": {
+    "summary": {
+      "narrative": "JSW Energy Limited has reported a 67% YoY increase in EBITDA to ₹ 3,180 Cr, driven by organic renewable capacity additions and contributions from Mahanadi and O2 Power. The company has a healthy balance sheet with a Net Debt to Equity ratio of 2.1x and Net Debt to Proforma Steady-state EBITDA of 4.8x.",
+      "points": [
+        "67% YoY increase in EBITDA to ₹ 3,180 Cr",
+        "Healthy balance sheet with Net Debt to Equity ratio of 2.1x",
+        "Net Debt to Proforma Steady-state EBITDA of 4.8x"
+      ]
+    },
+    "investment_thesis": {
+      "narrative": "The company's strategic acquisitions, such as the acquisition of KSK Water Infrastructure, and its focus on renewable energy capacity additions are expected to drive growth. The company's strong credit rating and healthy balance sheet also support its investment thesis.",
+      "points": [
+        "Strategic acquisitions to drive growth",
+        "Focus on renewable energy capacity additions",
+        "Strong credit rating and healthy balance sheet"
+      ]
+    },
+    "outlook": {
+      "narrative": "The company's outlook is positive, driven by its growing renewable energy portfolio and strategic acquisitions. However, the company faces risks such as debt and receivables, which need to be managed effectively.",
+      "points": [
+        "Growing renewable energy portfolio",
+        "Strategic acquisitions to drive growth",
+        "Risks such as debt and receivables need to be managed effectively"
+      ]
+    }
+  }
+}

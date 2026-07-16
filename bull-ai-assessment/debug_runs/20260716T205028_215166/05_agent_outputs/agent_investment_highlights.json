@@ -1,0 +1,47 @@
+{
+  "raw_response": "```json\n{\n  \"key_highlights\": [\n    {\n      \"title\": \"Reported EBITDA\",\n      \"detail\": \"increased 67% YoY to ₹ 3,180 Cr, primarily driven by organic renewable capacity additions and contribution from Mahanadi and O2 Power; H1 FY26 EBITDA grew by 79% YoY to ₹ 6,237 Cr\"\n    },\n    {\n      \"title\": \"Q2 FY26 Reported PAT\",\n      \"detail\": \"declined by 17% YoY to ₹ 705 Cr, while it grew by 5% YoY in H1 FY26 to ₹ 1,448 Cr\"\n    },\n    {\n      \"title\": \"Cash PAT\",\n      \"detail\": \"increased by 27% YoY to ₹ 1,512 Cr and H1 FY26 Cash PAT grew by 44% YoY to 3,090 Cr\"\n    },\n    {\n      \"title\": \"Healthy Balance Sheet\",\n      \"detail\": \"Net Debt to Equity at 2.1x, Net Debt to Proforma Steady-state EBITDA at 4.8x\"\n    },\n    {\n      \"title\": \"Receivables and Cash\",\n      \"detail\": \"Receivables on DSO basis stood at 64 days; Cash & Cash Equivalents stood at ₹ 6,181 Cr\"\n    },\n    {\n      \"title\": \"Credit Rating\",\n      \"detail\": \"affirmed at 'AA/Stable/A1+' by India Ratings and ICRA\"\n    },\n    {\n      \"title\": \"Installed Capacity\",\n      \"detail\": \"at 13.2 GW; added 443 MW organic renewable capacity during the quarter\"\n    },\n    {\n      \"title\": \"Strategic Acquisitions\",\n      \"detail\": \"Completed the strategic acquisition of KSK Water Infrastructure, locking in the Mahanadi plant’s water resource security\"\n    },\n    {\n      \"title\": \"Scheme of Arrangement\",\n      \"detail\": \"Entered in a Scheme of arrangement with GE Power India to acquire its boiler manufacturing business, securing a critical part of equipment supply for growth in thermal segment\"\n    },\n    {\n      \"title\": \"Definitive Agreement\",\n      \"detail\": \"Signed definitive agreement with Statkraft to acquire 150 MW under-construction Tidong HEP, for Enterprise Valuation of ~₹1,728 crores, subject to closing adjustments\"\n    }\n  ]\n}\n```",
+  "parsed_output": {
+    "key_highlights": [
+      {
+        "title": "Reported EBITDA",
+        "detail": "increased 67% YoY to ₹ 3,180 Cr, primarily driven by organic renewable capacity additions and contribution from Mahanadi and O2 Power; H1 FY26 EBITDA grew by 79% YoY to ₹ 6,237 Cr"
+      },
+      {
+        "title": "Q2 FY26 Reported PAT",
+        "detail": "declined by 17% YoY to ₹ 705 Cr, while it grew by 5% YoY in H1 FY26 to ₹ 1,448 Cr"
+      },
+      {
+        "title": "Cash PAT",
+        "detail": "increased by 27% YoY to ₹ 1,512 Cr and H1 FY26 Cash PAT grew by 44% YoY to 3,090 Cr"
+      },
+      {
+        "title": "Healthy Balance Sheet",
+        "detail": "Net Debt to Equity at 2.1x, Net Debt to Proforma Steady-state EBITDA at 4.8x"
+      },
+      {
+        "title": "Receivables and Cash",
+        "detail": "Receivables on DSO basis stood at 64 days; Cash & Cash Equivalents stood at ₹ 6,181 Cr"
+      },
+      {
+        "title": "Credit Rating",
+        "detail": "affirmed at 'AA/Stable/A1+' by India Ratings and ICRA"
+      },
+      {
+        "title": "Installed Capacity",
+        "detail": "at 13.2 GW; added 443 MW organic renewable capacity during the quarter"
+      },
+      {
+        "title": "Strategic Acquisitions",
+        "detail": "Completed the strategic acquisition of KSK Water Infrastructure, locking in the Mahanadi plant’s water resource security"
+      },
+      {
+        "title": "Scheme of Arrangement",
+        "detail": "Entered in a Scheme of arrangement with GE Power India to acquire its boiler manufacturing business, securing a critical part of equipment supply for growth in thermal segment"
+      },
+      {
+        "title": "Definitive Agreement",
+        "detail": "Signed definitive agreement with Statkraft to acquire 150 MW under-construction Tidong HEP, for Enterprise Valuation of ~₹1,728 crores, subject to closing adjustments"
+      }
+    ]
+  }
+}

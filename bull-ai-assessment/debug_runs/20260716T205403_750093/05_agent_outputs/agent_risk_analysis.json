@@ -1,0 +1,56 @@
+{
+  "raw_response": "```json\n{\n  \"risk_factors\": [\n    {\n      \"label\": \"Debt Leverage\",\n      \"description\": \"Net Debt to Equity at 2.1x, Net Debt to Proforma Steady-state EBITDA at 4.8x\",\n      \"impact\": null,\n      \"mitigants\": [],\n      \"metrics\": {\n        \"Net Debt to Equity\": 2.1,\n        \"Net Debt to Proforma Steady-state EBITDA\": 4.8\n      }\n    },\n    {\n      \"label\": \"Receivables\",\n      \"description\": \"Receivables on DSO basis stood at 64 days\",\n      \"impact\": null,\n      \"mitigants\": [],\n      \"metrics\": {\n        \"DSO\": 64\n      }\n    },\n    {\n      \"label\": \"Credit Rating\",\n      \"description\": \"Credit rating affirmed at 'AA/Stable/A1+' by India Ratings and ICRA\",\n      \"impact\": null,\n      \"mitigants\": [],\n      \"metrics\": {}\n    },\n    {\n      \"label\": \"Dependence on Renewable Energy\",\n      \"description\": \"Added 443 MW organic renewable capacity during the quarter\",\n      \"impact\": null,\n      \"mitigants\": [],\n      \"metrics\": {\n        \"Organic Renewable Capacity Addition\": 443\n      }\n    },\n    {\n      \"label\": \"Acquisition Risks\",\n      \"description\": \"Completed the strategic acquisition of KSK Water Infrastructure, locking in the Mahanadi plant’s water resource security\",\n      \"impact\": null,\n      \"mitigants\": [],\n      \"metrics\": {}\n    },\n    {\n      \"label\": \"Supply Chain Risks\",\n      \"description\": \"Entered in a Scheme of arrangement with GE Power India to acquire its boiler manufacturing business, securing a critical part of equipment supply for growth in thermal segment\",\n      \"impact\": null,\n      \"mitigants\": [],\n      \"metrics\": {}\n    }\n  ]\n}\n```",
+  "parsed_output": {
+    "risk_factors": [
+      {
+        "label": "Debt Leverage",
+        "description": "Net Debt to Equity at 2.1x, Net Debt to Proforma Steady-state EBITDA at 4.8x",
+        "impact": null,
+        "mitigants": [],
+        "metrics": {
+          "Net Debt to Equity": 2.1,
+          "Net Debt to Proforma Steady-state EBITDA": 4.8
+        }
+      },
+      {
+        "label": "Receivables",
+        "description": "Receivables on DSO basis stood at 64 days",
+        "impact": null,
+        "mitigants": [],
+        "metrics": {
+          "DSO": 64
+        }
+      },
+      {
+        "label": "Credit Rating",
+        "description": "Credit rating affirmed at 'AA/Stable/A1+' by India Ratings and ICRA",
+        "impact": null,
+        "mitigants": [],
+        "metrics": {}
+      },
+      {
+        "label": "Dependence on Renewable Energy",
+        "description": "Added 443 MW organic renewable capacity during the quarter",
+        "impact": null,
+        "mitigants": [],
+        "metrics": {
+          "Organic Renewable Capacity Addition": 443
+        }
+      },
+      {
+        "label": "Acquisition Risks",
+        "description": "Completed the strategic acquisition of KSK Water Infrastructure, locking in the Mahanadi plant’s water resource security",
+        "impact": null,
+        "mitigants": [],
+        "metrics": {}
+      },
+      {
+        "label": "Supply Chain Risks",
+        "description": "Entered in a Scheme of arrangement with GE Power India to acquire its boiler manufacturing business, securing a critical part of equipment supply for growth in thermal segment",
+        "impact": null,
+        "mitigants": [],
+        "metrics": {}
+      }
+    ]
+  }
+}

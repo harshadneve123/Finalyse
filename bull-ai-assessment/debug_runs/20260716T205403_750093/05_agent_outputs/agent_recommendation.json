@@ -1,0 +1,24 @@
+{
+  "raw_response": "```json\n{\n  \"recommendation\": null,\n  \"cmp\": null,\n  \"financial_tables\": [\n    {\n      \"label\": \"Thermal Assets | Q2 FY26 (1/2)\",\n      \"values\": {\n        \"Q2 FY26\": null\n      }\n    },\n    {\n      \"label\": \"Thermal Assets | Q2 FY26 (2/2)\",\n      \"values\": {\n        \"Q2 FY25\": null,\n        \"Q2 FY26\": null,\n        \"H1 FY25\": null,\n        \"H1 FY26\": null\n      }\n    }\n  ]\n}\n```",
+  "parsed_output": {
+    "recommendation": null,
+    "cmp": null,
+    "financial_tables": [
+      {
+        "label": "Thermal Assets | Q2 FY26 (1/2)",
+        "values": {
+          "Q2 FY26": null
+        }
+      },
+      {
+        "label": "Thermal Assets | Q2 FY26 (2/2)",
+        "values": {
+          "Q2 FY25": null,
+          "Q2 FY26": null,
+          "H1 FY25": null,
+          "H1 FY26": null
+        }
+      }
+    ]
+  }
+}
