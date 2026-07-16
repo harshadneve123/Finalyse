@@ -129,6 +129,7 @@ class ReportData(StructuredModel):
     balance_sheet: list[FinancialRow] = Field(default_factory=list)
     cash_flow: list[FinancialRow] = Field(default_factory=list)
     ratios: list[FinancialRow] = Field(default_factory=list)
+    pending_sections: list[str] = Field(default_factory=list)
 
     @field_validator("revenue_trend", "ebitda_trend", "pat_trend", mode="before")
     @classmethod

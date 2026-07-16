@@ -35,3 +35,6 @@ class DebugRun:
 
     def agent(self, name: str, payload: Any) -> None:
         self.write(f"05_agent_outputs/agent_{name}.json", payload)
+
+    def text(self, name: str, content: str) -> None:
+        (self.path / name).write_text(content, encoding="utf-8")

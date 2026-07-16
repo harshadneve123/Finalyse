@@ -22,8 +22,11 @@ class Settings:
     # Per-agent budgets keep requests under a conservative TPM limit.
     CHUNK_SIZE_TOKENS = int(os.getenv("CHUNK_SIZE_TOKENS", "1800"))
     CHUNK_OVERLAP_TOKENS = int(os.getenv("CHUNK_OVERLAP_TOKENS", "180"))
-    RETRIEVAL_CHUNKS_PER_AGENT = int(os.getenv("RETRIEVAL_CHUNKS_PER_AGENT", "2"))
-    AGENT_MAX_COMPLETION_TOKENS = int(os.getenv("AGENT_MAX_COMPLETION_TOKENS", "900"))
+    RETRIEVAL_CHUNKS_PER_AGENT = int(os.getenv("NUMBER_OF_RETRIEVED_CHUNKS", "2"))
+    AGENT_MAX_COMPLETION_TOKENS = int(os.getenv("MAX_OUTPUT_TOKENS", "500"))
+    MAX_CONTEXT_TOKENS = int(os.getenv("MAX_CONTEXT_TOKENS", "1600"))
+    MAX_TOTAL_TOKENS_PER_REPORT = int(os.getenv("MAX_REPORT_TOKEN_BUDGET", "9000"))
+    NUMBER_OF_AGENTS = int(os.getenv("NUMBER_OF_AGENTS", "4"))
     TOKENIZER_ENCODING = os.getenv("TOKENIZER_ENCODING", "cl100k_base")
     EMBEDDING_DIMENSIONS = int(os.getenv("EMBEDDING_DIMENSIONS", "768"))
     MAX_UPLOAD_MB = int(os.getenv("MAX_UPLOAD_MB", "20"))
